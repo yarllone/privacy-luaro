@@ -349,7 +349,7 @@
             <rect x="2" y="3" width="12" height="11" rx="1.5" stroke="currentColor" stroke-width="1.3"/>
             <path d="M5 1.5v3M11 1.5v3M2 7h12" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
           </svg>
-          Last updated: October 13, 2026
+          Last updated: October 17, 2026
         </span>
         <span class="meta-item">
           <svg viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -363,6 +363,7 @@
 
      <div class="section">
       <p>This Privacy Policy describes how users’ data is handled in Luaro (the "App", “Application”): an iOS app, operated by Yaroslav Lishchynskyi ("the Developer", "we," "us," or “ours”).</p>
+      <p>Luaro is designed to keep your content and settings on your device. Limited technical and transactional data may be processed by trusted third-party services described below (Apple, RevenueCat, Google Firebase) solely to operate subscriptions, analytics, and crash diagnostics.</p>
     </div>
 
     <!-- TOC -->
@@ -373,7 +374,7 @@
         <li><a href="#local-storage">Local Data Storage</a></li>
         <li><a href="#family-controls">Apple Family Controls &amp; Screen Time</a></li>
         <li><a href="#payments">Payments, Subscriptions &amp; RevenueCat</a></li>
-        <li><a href="#analytics">Third-Party Analytics</a></li>
+        <li><a href="#analytics">Third-Party Analytics &amp; Crash Diagnostics</a></li>
         <li><a href="#compliance">Global Compliance &amp; Your Rights</a></li>
         <li><a href="#age">Age Requirements</a></li>
         <li><a href="#retention">Data Retention &amp; Deletion</a></li>
@@ -388,36 +389,44 @@
       <div class="section" id="no-personal-data">
         <span class="section-number">01</span>
         <h2>Minimized Personal Data Collection</h2>
-        <div class="callout">
-          <span class="callout-icon">🔒</span>
-          <span>Luaro is designed to minimize data collection and does not collect directly identifying personal information such as your name, email address, or phone number.</span>
-        </div>
-        <ul>
-          <li>No account registration required.</li>
-          <li>We do not collect names, email addresses, phone numbers, or any other personal identifiers.</li>
-        </ul>
+
+<div class="callout">
+  <span class="callout-icon">🔒</span>
+  <span>Luaro does not require an account and does not collect directly identifying personal information such as your name, email address, or phone number for app use. If you contact support, you may choose to share an email address and message content with us.</span>
+</div>
+<ul>
+  <li>No account registration required.</li>
+  <li>We do not collect names, email addresses, or phone numbers as part of normal App use.</li>
+  <li>If you email us (for example via in-app support), we receive the information you include in that message solely to respond.</li>
+</ul>
+        
       </div>
 
       <div class="section" id="local-storage">
         <span class="section-number">02</span>
         <h2>Local Data Storage (On-Device)</h2>
-        <p>All data created or managed within the App is stored exclusively on your device:</p>
-        <ul>
-          <li><strong>Local Content:</strong> Luaro allows you to create custom unlock steps, adding your own text, photos, and videos. All these media files and texts are processed and stored exclusively locally on your device using Apple's native SwiftData framework. We do not access your content, collect it, or transfer it to any third-party servers.</li>
-          <li><strong>App Settings:</strong> Your preferences are stored locally using iOS-native storage (UserDefaults, SwiftData).</li>
-          <li><strong>AppGroups:</strong> We use AppGroups to enable different parts of the app to work together on your device — such as the main app, blocking shields, and usage report widgets. This is a standard iOS feature that keeps all data on your device only.</li>
-        </ul>
+
+<p>Your App content and preferences are stored on your device:</p>
+<ul>
+  <li><strong>Local Content:</strong> Luaro lets you create custom unlock steps with your own text, photos, and videos. These media files and texts are processed and stored locally using Apple’s SwiftData framework and on-device file storage. We do not access your content, collect it, or transfer it to third-party servers.</li>
+  <li><strong>App Settings &amp; Features:</strong> Preferences, blocking sessions, habits, and optional Perspective settings (such as a birth date and expected lifespan for the Life in Weeks view, and your self-reported screen-time averages/goals) are stored locally using iOS-native storage (UserDefaults, SwiftData).</li>
+  <li><strong>App Groups:</strong> We use App Groups so different parts of the App can work together on your device — such as the main app, blocking shields, Device Activity Report extensions, and Live Activities. This keeps that shared data on your device.</li>
+</ul>
+<p>Separately, limited technical data may leave your device when you use subscriptions, analytics, or when the App reports a crash, as described in the sections below.</p>
+        
       </div>
 
       <div class="section" id="family-controls">
         <span class="section-number">03</span>
         <h2>Apple Family Controls &amp; Screen Time Data</h2>
-        <p>The App uses Apple's native Family Controls, ManagedSettings, and DeviceActivity frameworks to provide its core functionality (blocking apps and displaying usage reports).</p>
-        <ul>
-          <li>We do not have access to your browsing history, specific app usage data, or any statistics.</li>
-          <li>All report views are generated and calculated in a separate process (Apple native Device Activity Report extension).</li>
-          <li><strong>Local Processing:</strong> All usage data is processed by the iOS operating system and presented to you via system-generated views. This information never leaves your device and is not accessible to the Developer.</li>
-        </ul>
+        
+<p>The App uses Apple's native Family Controls, ManagedSettings, and DeviceActivity frameworks to provide its core functionality (blocking apps and displaying usage reports).</p>
+<ul>
+  <li>We do not have access to your browsing history, and we do not receive your Screen Time usage statistics.</li>
+  <li>Usage report views are rendered in a separate process using Apple’s Device Activity Report extension. The report UI is generated on your device from system-provided data.</li>
+  <li><strong>Local Processing:</strong> Usage data for these reports is processed by iOS and presented to you on-device. This Screen Time information is not sent to our servers and is not accessible to the Developer.</li>
+</ul>
+        
       </div>
 
       <div class="section" id="payments">
@@ -430,82 +439,92 @@
         </ul>
         <div class="callout">
           <span class="callout-icon">ℹ️</span>
-          <span>When you make a purchase, only an automatically generated, anonymous identifier (App User ID) and transactional receipt data are shared with  <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">RevenueCat</a>. This data is not used by us to personally identify you.</span>
+          <span>When you make a purchase, an automatically generated, anonymous identifier (App User ID) and transactional receipt data are shared with  <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">RevenueCat</a>. This data is not used by us to personally identify you.</span>
         </div>
       </div>
 
       <div class="section" id="analytics">
         <span class="section-number">05</span>
-      <h2>Third-Party Analytics</h2>
-  <p>
-    Starting with version 1.5, we use Firebase Analytics,
-    a service provided by Google, to understand how users
-    interact with our app and to help us improve its
-    performance and user experience.
-  </p>
-
-  <p>
-    Depending on how the service is configured, Firebase
-    Analytics may collect information such as app usage
-    events, session information, device-related information,
-    and diagnostic data. The specific information collected
-    depends on the features enabled and the app's configuration.
-  </p>
-
-  <p>
-    We use this information to analyze usage trends, improve
-    existing features, and guide the development of future
-    updates. Data is processed by Google in accordance with
-    its applicable privacy terms and policies.
-  </p>
-
-  <p>
-    For more information, please see the
-    <a href="https://firebase.google.com/support/privacy"
-       target="_blank"
-       rel="noopener noreferrer">
-      Firebase Privacy and Security documentation
-    </a>.
-  </p>
+        <h2>Third-Party Analytics &amp; Crash Diagnostics</h2>
+        <p>
+          Starting with version 1.5, we use Firebase services provided by Google
+          to improve the App.
+        </p>
+        
+        <p>
+          <strong>Firebase Analytics.</strong>
+          We use Firebase Analytics to understand how users interact with the App
+          and to improve performance and user experience. Firebase Analytics may
+          collect information such as app usage events, session information,
+          device-related information, and diagnostic data. The specific information
+          collected depends on the features enabled and the App’s configuration.
+        </p>
+        
+        <p>
+          We use this information to analyze usage trends, improve existing features,
+          and guide future updates. Data is processed by Google in accordance with
+          its applicable privacy terms and policies.
+        </p>
+        
+        <p>
+          <strong>Firebase Crashlytics.</strong>
+          We use Firebase Crashlytics to diagnose crashes and stability issues.
+          If the App crashes, Crashlytics may collect diagnostic information such as
+          crash stack traces, device model, OS version, and an anonymous installation
+          identifier. This data is used only to fix bugs and improve reliability.
+          We do not use Crashlytics to collect your name, email address, photos,
+          unlock-step content, or Screen Time statistics.
+        </p>
+        
+        <p>
+          For more information, please see the
+          <a href="https://firebase.google.com/support/privacy"
+             target="_blank"
+             rel="noopener noreferrer">
+            Firebase Privacy and Security documentation
+          </a>.
+        </p>
       
       </div>
 
       <div class="section" id="compliance">
         <span class="section-number">06</span>
         <h2>Global Compliance &amp; Your Rights</h2>
-        <p>Since we do not collect or store any personal data on our servers, most data protection rights (access, rectification, or deletion requests) are not applicable to our service.</p>
-        <p>However, you maintain full control over your local data and purchases:</p>
+        <p>Most of your App content and settings remain only on your device. Limited technical and transactional data processed by Apple, RevenueCat, and Google Firebase is handled by those providers under their own privacy policies.</p>
+        <p>You maintain control over your local data and purchases:</p>
         <ul>
-          <li>Delete all app data by deleting the App from your device.</li>
-          <li>Reset your settings within the App at any time.</li>
-          <li>Manage or cancel your subscription through your Apple ID account settings.</li>
+        <li>Delete locally stored App data by deleting the App from your device.</li>
+        <li>Edit or delete sessions, habits, media, and settings within the App.</li>
+        <li>Manage or cancel your subscription through your Apple ID account settings.</li>
+        <li>Contact us at <a href="mailto:support@luaro.app">support@luaro.app</a> if you have questions about data processed by our third-party providers or wish to request assistance regarding your rights under applicable law.</li>
         </ul>
         <div class="callout">
           <span class="callout-icon">🌍</span>
           <span>Luaro is designed to respect modern privacy standards. If you have questions about your rights under your local jurisdiction, contact us at <a href="mailto:support@luaro.app">support@luaro.app</a>.</span>
         </div>
-      </div>
+              </div>
 
       <div class="section" id="age">
         <span class="section-number">07</span>
         <h2>Age Requirements</h2>
-        <p>The App is intended for users aged 13 and older. We do not knowingly collect data from children under 13. Since the App does not collect personal data, age verification is not required.</p>
+        <p>The App is intended for users aged 13 and older. We do not knowingly collect data from children under 13. The App does not require account registration or age verification.</p>
         <p>If you are under 18, please ensure you have parental consent before making any in-app purchases. Parents and guardians: if you believe your child under 13 is using the App and you have concerns, please contact us at <a href="mailto:support@luaro.app">support@luaro.app</a>.</p>
       </div>
 
       <div class="section" id="retention">
         <span class="section-number">08</span>
         <h2>Data Retention &amp; Deletion</h2>
-        <p>All data stored by the App remains on your device indefinitely until you choose to delete it.</p>
+        <p>Data stored by the App on your device remains there until you delete it or delete the App.</p>
         <ul>
-          <p><strong>Device Deletion:</strong> When you delete the App, all locally stored data (settings, preferences, media files) is permanently removed.<p>
+          <li><strong>Device deletion:</strong> When you delete the App, locally stored data (settings, preferences, media files, sessions, and habits) is removed from your device.</li>
+          <li><strong>Third-party services:</strong> Data processed by Apple, RevenueCat, and Google Firebase (such as purchase records, analytics events, and crash reports) is retained according to those providers’ policies and retention periods. Deleting the App does not automatically erase data already held by those services.</li>
         </ul>
       </div>
 
       <div class="section" id="changes">
         <span class="section-number">09</span>
         <h2>Changes to This Policy</h2>
-        <p>We may update our Privacy Policy from time to time. Any changes will be posted on this page with an updated "Last updated" date. You will also be informed about changes within the App.</p>
+        <p>We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated "Last updated" date. The current version is also available from within the App.</p>
       </div>
 
       <hr class="divider" />
