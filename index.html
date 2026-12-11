@@ -349,7 +349,7 @@
             <rect x="2" y="3" width="12" height="11" rx="1.5" stroke="currentColor" stroke-width="1.3"/>
             <path d="M5 1.5v3M11 1.5v3M2 7h12" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
           </svg>
-          Last updated: October 17, 2026
+          Last updated: December 11, 2026
         </span>
         <span class="meta-item">
           <svg viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -363,7 +363,7 @@
 
      <div class="section">
       <p>This Privacy Policy describes how users’ data is handled in Luaro (the "App", “Application”): an iOS app, operated by Yaroslav Lishchynskyi ("the Developer", "we," "us," or “ours”).</p>
-      <p>Luaro is designed to keep your content and settings on your device. Limited technical and transactional data may be processed by trusted third-party services described below (Apple, RevenueCat, Google Firebase) solely to operate subscriptions, analytics, and crash diagnostics.</p>
+      <p>Luaro is designed to keep your content and settings on your device. Starting with version 1.6, habits and habit history are also saved to your private iCloud account so they can stay in sync across your devices. Limited technical and transactional data may be processed by trusted third-party services described below (Apple, RevenueCat, Google Firebase) to operate that sync, subscriptions, analytics, and crash diagnostics.</p>
     </div>
 
     <!-- TOC -->
@@ -372,6 +372,7 @@
       <ol>
         <li><a href="#no-personal-data">Minimized Personal Data Collection</a></li>
         <li><a href="#local-storage">Local Data Storage</a></li>
+        <li><a href="#icloud">iCloud Sync &amp; Habit History</a></li>
         <li><a href="#family-controls">Apple Family Controls &amp; Screen Time</a></li>
         <li><a href="#payments">Payments, Subscriptions &amp; RevenueCat</a></li>
         <li><a href="#analytics">Third-Party Analytics &amp; Crash Diagnostics</a></li>
@@ -406,7 +407,7 @@
         <span class="section-number">02</span>
         <h2>Local Data Storage (On-Device)</h2>
 
-<p>Your App content and preferences are stored on your device:</p>
+<p>Your App content and preferences are stored on your device. Habit data is also mirrored to your private iCloud account, as described in <a href="#icloud">iCloud Sync &amp; Habit History</a>.</p>
 <ul>
   <li><strong>Local Content:</strong> Luaro lets you create custom unlock steps with your own text, photos, and videos. These media files and texts are processed and stored locally using Apple’s SwiftData framework and on-device file storage. We do not access your content, collect it, or transfer it to third-party servers.</li>
   <li><strong>App Settings &amp; Features:</strong> Preferences, blocking sessions, habits, and optional Perspective settings (such as a birth date and expected lifespan for the Life in Weeks view, and your self-reported screen-time averages/goals) are stored locally using iOS-native storage (UserDefaults, SwiftData).</li>
@@ -414,6 +415,36 @@
 </ul>
 <p>Separately, limited technical data may leave your device when you use subscriptions, analytics, or when the App reports a crash, as described in the sections below.</p>
         
+      </div>
+
+            <div class="section" id="icloud">
+        <span class="section-number">03</span>
+        <h2>iCloud Sync &amp; Habit History</h2>
+
+<p>Starting with version 1.6, Luaro uses Apple iCloud to keep your habits and their history available across devices signed in to the same iCloud account. Sync uses Apple’s CloudKit and your <strong>private</strong> iCloud database. That database belongs to your Apple ID. We do not receive a copy of it, and we cannot read it.</p>
+
+<div class="callout">
+  <span class="callout-icon">☁️</span>
+  <span>Habit history is saved so you do not lose it when you reinstall Luaro or use another device with the same iCloud account. It is stored by Apple in your iCloud account, not on the Developer’s servers.</span>
+</div>
+
+<p><strong>What is synced</strong></p>
+<ul>
+  <li><strong>Habits:</strong> names, symbols, type, goals, reminders, folders, and related habit settings.</li>
+  <li><strong>Habit history:</strong> individual log entries (when a habit was completed, screen time earned, and time spent) and the daily summaries used for the contribution grid.</li>
+  <li><strong>Earned screen-time balance:</strong> a ledger of credits and debits, so time you earn on one device and spend on another stays consistent.</li>
+</ul>
+
+<p>If you already used Luaro before version 1.6, your existing on-device habits and history are moved into this iCloud store so they can sync. If you are not signed in to iCloud, or if iCloud sync is unavailable, this data stays on that device only.</p>
+
+<p><strong>What is not synced</strong></p>
+<ul>
+  <li>Blocking sessions and custom unlock steps, including your text, photos, and videos.</li>
+  <li>Screen Time reports and usage statistics. Those stay on the device, as described below.</li>
+</ul>
+
+<p>You can stop sync by turning off iCloud for Luaro in your device’s iCloud settings. Apple’s handling of iCloud data is described in <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple’s Privacy Policy</a>.</p>
+
       </div>
 
       <div class="section" id="family-controls">
